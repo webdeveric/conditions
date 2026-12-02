@@ -15,7 +15,7 @@
   ],
   "scripts": {
     "test": "phpunit --colors=always --coverage-text",
-    "md": "phpmd 'src,tests' text phpmd.xml",
+    "md": "phpmd analyze src tests --format text --ruleset phpmd.xml",
     "phpcbf": "phpcbf",
     "phpcs": "phpcs",
     "phpmd": "phpmd",
@@ -55,8 +55,8 @@
     "php": ">=7.0"
   },
   "require-dev": {
-    "phpmd/phpmd": "^2.6",
-    "phpunit/phpunit": "^9.0",
-    "squizlabs/php_codesniffer": "^3.0"
+    "phpmd/phpmd": "^3.0",
+    "phpunit/phpunit": "^13.4",
+    "squizlabs/php_codesniffer": "^4.0"
   }
 }
