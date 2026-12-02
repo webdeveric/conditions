@@ -88,7 +88,7 @@ fi
 
 notice-message "🔎  Checking coding mess"
 
-$composer_path phpmd $CSV_STAGED_PHP_FILES text ./phpmd.xml
+$composer_path phpmd -- analyze --format text --ruleset ./phpmd.xml $ALL_STAGED_PHP_FILES
 
 if [ $? != 0 ]
 then

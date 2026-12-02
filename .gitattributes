@@ -1,5 +1,5 @@
 * text=auto
 .editorconfig export-ignore
 tests/ export-ignore
-phpunit.xml export-ignore
+phpunit.dist.xml export-ignore
 readme.md export-ignore
