@@ -3,3 +3,4 @@ vendor/
 docs/
 build/
 phpmd-report.xml
+.phpunit.cache/
